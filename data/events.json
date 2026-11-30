@@ -1,23 +1,11 @@
 {
-  "updatedAt": "2026-11-29T15:30:10.372Z",
+  "updatedAt": "2026-11-30T19:07:01.751Z",
   "events": [
     {
       "company": "Microsoft",
       "date": "2026-09-30",
       "event": "http://www.microsoft.com/en-us/investor",
       "url": "http://www.microsoft.com/en-us/investor"
-    },
-    {
-      "company": "NVIDIA",
-      "date": "2026-11-17",
-      "event": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-      "url": "https://investor.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
-    },
-    {
-      "company": "NVIDIA",
-      "date": "2026-11-17",
-      "event": "Read Press Release",
-      "url": "https://investor.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
     },
     {
       "company": "Target",
